@@ -5,7 +5,7 @@ A Neovim plugin for Web development (HTML, CSS, JavaScript). Serve, format, lint
 ## Install with silzy.nvim
 
 ```lua
-use { "SilpofGames/web-dev.nvim",
+use { "SilpofGames/web-dev",
   config = function()
     require("web-dev").setup({ port = 3000 })
   end,
